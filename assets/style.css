@@ -1,0 +1,67 @@
+/* =========================================
+BACKGROUND
+========================================= */
+
+.stApp {
+    background:
+        radial-gradient(circle at top left, #1e3a8a, transparent 35%),
+        radial-gradient(circle at bottom right, #0f172a, transparent 30%),
+        linear-gradient(135deg, #020617, #0f172a);
+
+    color: white;
+}
+
+/* =========================================
+GLOBAL
+========================================= */
+
+.block-container {
+    padding-top: 1rem;
+    max-width: 1600px;
+}
+
+/* =========================================
+HEADER
+========================================= */
+
+.title {
+    font-size: 4rem;
+    font-weight: 900;
+    text-align: center;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+}
+
+/* =========================================
+SECTION TITLE
+========================================= */
+
+.section-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* =========================================
+RESULT CARD
+========================================= */
+
+.result-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 28px;
+    padding: 30px;
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+}
+
+/* =========================================
+DIGIT
+========================================= */
